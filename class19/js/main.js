@@ -18,7 +18,7 @@ function takesInFour(n1,n2,n3,n4){
 console.log(takesInFour(10,111,23,17));
 // Create a function that takes in 2 numbers. Console log the first number to the power of the second. Call the function
 const power = (num1,num2) => {
-    console.log(num1 ** num2);
+    console.log(Math.pow(num1, num2));
 }
 power(2,2);
 
